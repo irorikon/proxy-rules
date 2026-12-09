@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/metacubex/mihomo v1.19.33
-	github.com/sagernet/sing-box v1.14.6
+	github.com/sagernet/sing-box v1.14.8
 	github.com/v2fly/v2ray-core/v5 v5.52.0
 	google.golang.org/protobuf v1.36.11
 )
@@ -13,7 +13,7 @@ require (
 	github.com/adrg/xdg v0.5.3 // indirect
 	github.com/bahlo/generic-list-go v0.2.0 // indirect
 	github.com/dlclark/regexp2 v1.12.0 // indirect
-	github.com/fsnotify/fsnotify v1.9.0 // indirect
+	github.com/fsnotify/fsnotify v1.10.1 // indirect
 	github.com/gofrs/uuid/v5 v5.5.1 // indirect
 	github.com/golang/protobuf v1.5.4 // indirect
 	github.com/klauspost/compress v1.19.1 // indirect
@@ -33,7 +33,7 @@ require (
 	github.com/miekg/dns v1.1.72 // indirect
 	github.com/openacid/low v0.1.21 // indirect
 	github.com/oschwald/maxminddb-golang v1.13.1 // indirect
-	github.com/sagernet/sing v0.9.7-0.20261127131305-db09250ecaed // indirect
+	github.com/sagernet/sing v0.9.7-0.20261206004712-46da6330808e // indirect
 	github.com/samber/lo v1.53.0 // indirect
 	github.com/sirupsen/logrus v1.9.4 // indirect
 	github.com/vmihailenco/msgpack/v5 v5.4.1 // indirect
